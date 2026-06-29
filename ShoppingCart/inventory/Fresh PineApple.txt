@@ -1,0 +1,6 @@
+Fresh PineApple
+200.0
+5
+FRUITS
+200 Per KG
+inventory/images/Fresh_PineApple.png

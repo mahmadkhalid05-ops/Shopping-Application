@@ -1,0 +1,6 @@
+PineApple
+50.0
+99
+FRUITS
+per Kg
+inventory/images/PineApple.png

@@ -1,0 +1,6 @@
+Banana
+70.0
+45
+FRUITS
+Rs. 60 per Dozen
+inventory/images/Banana.png

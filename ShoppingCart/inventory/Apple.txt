@@ -1,0 +1,6 @@
+Apple
+400.0
+9
+FRUITS
+Rs. 400 per KG
+inventory/images/Apple.png

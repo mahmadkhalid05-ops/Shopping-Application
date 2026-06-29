@@ -1,0 +1,36 @@
+Order No: 1
+Product: Apple, Quantity: 5, Subtotal before discount: 1500.00
+Total before discount: 1500.00
+Total after discount: 1500.00
+
+Order No: 2
+Product: Apple, Quantity: 5, Subtotal before discount: 1500.00
+Total before discount: 1500.00
+Total after discount: 1350.00
+
+Order No: 3
+Product: Banana, Quantity: 3, Subtotal before discount: 180.00
+Total before discount: 180.00
+Total after discount: 180.00
+
+Order No: 4
+Product: Apple, Quantity: 1, Subtotal before discount: 300.00
+Total before discount: 300.00
+Total after discount: 290.00
+
+Order No: 5
+Product: Milk, Quantity: 2, Subtotal before discount: 400.00
+Total before discount: 400.00
+Total after discount: 360.00
+
+Order No: 6
+Product: Banana, Quantity: 1, Subtotal before discount: 60.00
+Total before discount: 60.00
+Total after discount: 60.00
+
+Order No: 7
+Product: Banana, Quantity: 1, Subtotal before discount: 60.00
+Product: PineApple, Quantity: 1, Subtotal before discount: 50.00
+Total before discount: 110.00
+Total after discount: 110.00
+

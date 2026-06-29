@@ -1,0 +1,6 @@
+Milk
+200.0
+498
+DAIRY
+per KG
+inventory/images/Milk.png

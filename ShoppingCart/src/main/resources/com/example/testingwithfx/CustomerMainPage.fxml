@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_CENTER" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.testingwithfx.CustomerMainPage">
+   <children>
+      <VBox alignment="TOP_CENTER" spacing="30.0">
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="30.0">
+               <children>
+            
+                                      <ImageView fitHeight="99.0" fitWidth="188.0" pickOnBounds="true" preserveRatio="true">
+            
+                                          <image>
+                            <Image url="@Logo/Picture1.png" />
+                        </image>
+            
+                                      </ImageView>
+                  <TextField fx:id="searchBox" maxWidth="500.0" promptText="Search" HBox.hgrow="ALWAYS" />
+               </children>
+            </HBox>
+      
+                    <!-- Scroll Pane with Grid -->
+              <ScrollPane fx:id="scrollPane" prefHeight="400.0" prefWidth="1155.0" VBox.vgrow="ALWAYS" />
+            <HBox alignment="CENTER" spacing="30.0">
+               <children>
+            
+                          <Button fx:id="viewShoppingCart" mnemonicParsing="false" onAction="#setViewShoppingCart" prefHeight="50.0" prefWidth="209.0" text="View Shopping Cart" />
+            
+                          <Button fx:id="checkout" mnemonicParsing="false" onAction="#setCheckout" prefHeight="50.0" prefWidth="200.0" text="Checkout" />
+            
+                          <Button fx:id="viewHistory" mnemonicParsing="false" onAction="#setViewHistory" prefHeight="50.0" prefWidth="200.0" text="View Order History" />
+            
+                          <Button fx:id="viewCustomerDetails" mnemonicParsing="false" onAction="#setViewCustomerDetails" prefHeight="50.0" prefWidth="200.0" text="Customer Details" />
+            
+                          <Button fx:id="logOut" mnemonicParsing="false" onAction="#setLogOut" prefHeight="50.0" prefWidth="200.0" text="Log Out" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="100.0" left="100.0" right="100.0" top="50.0" />
+   </padding>
+</StackPane>
